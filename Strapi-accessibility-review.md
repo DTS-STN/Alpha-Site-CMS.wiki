@@ -1,14 +1,44 @@
-Blurb about Strapi
+## Introduction
 
-Blurb about the assessment
+Strapi is an open-source, free-to-use headless JavaScript Content Management System (CMS) that enables content-rich experiences to be created, managed and exposed to any digital product, channel or device.
 
-Let’s do it
+Using Strapi as the CMS for the Service Canada Labs site is a low-risk opportunity to enable true agile experimentation within BDM, and more generally at ESDC. The SC Labs site is a standalone product with a dedicated team, and the team’s preference is to implement a cloud-native architecture that includes Strapi as an open-source, self-managed CMS. In the case of Strapi, DECD is taking a truly agile approach by gaining experience with promising new software in a low-risk setting.
+
+### Strapi accessibility audit
+
+An ADAM / ITAM accessibility audit performed by ESDC found that Strapi is not accessible out-of-the-box. In particular, issues raised were related to colour contrast, broken or missing aria attributes, and confusing focus styles. 
+
+> Default text and user interface components colours are very low contrast, and thus could be constantly misread are missed entirely by low vision users. At worse, it can give some users pain and headaches. 
+
+> This web application was apparently not constructed for blind users in mind. Aria attributes are broken, the focus is unpredictable, etc. 
+
+> Failing to provide an adequate and predictable focus order makes is so that keyboard-only users with mobility and dexterity problems will have trouble using this application. 
+
+Ultimately, Strapi failed the accessibility review, with the verdict that "the use of this product at ESDC will affect employees who need assistive technologies, have mobility / dexterity problems or have cognitive issues."
+
+### Remediation plan
+
+Since Strapi is an open-source product, we are able to modify the interface and fix many, if not all, of the identified issues. Scanning a variety of the commonly-used pages with the [deque axe](https://www.deque.com/axe/) tool finds many of the same categories of violations that were identified by the Strapi audit. 
+
+The large number of violations and warnings identified are in many cases to do with multiple instances of the same error being identified, sometimes multiple times on the same page, other times across different pages. 
+
+The list of issues below identify the issues that are being flagged, describes where they occur on the page, how to address them, and then makes a size estimate of how hard it would be to fix. (Note: getting familiarized with Strapi's markup and how the code is organized is not accounted for in the size estimates, only the difficulty of fixing the specific issues themselves.)
+
+What we can see is that many of the issues are fairly small, and with a dedicated amount of time to spend on this (8-12 weeks), Strapi's accessibility would be significantly improved.
+
+## Accessibility issues identified by axe
+
+Note: Size estimates are based on T-shirt sizing, where:
+
+- `M`: Medium: it should take a day or two to fix this
+- `S`: Small: it should take half a day/most of a day to fix this
+- `XS`: Extra-small: it should take 90 minutes or less to fix this
 
 ### Login page
 
 https://alphasite-admin.dts-stn.com/auth/login
 
-All issues: 14.
+**Total: 14**
 
 | Problem | # | Explanation | Fix | Size  |
 |---------|---|-------------|-----|----------|
@@ -25,7 +55,7 @@ For this page, there isn't a whole lot of work to do, but we do need to be able 
 
 https://alphasite-admin.dts-stn.com/ (link only works if logged in)
 
-All issues: 39.
+**Total: 39**
 
 | Problem | # | Explanation | Fix | Size  |
 |---------|---|-------------|-----|----------|
@@ -44,7 +74,7 @@ Note that these are called "Projects" now on the alpha site, but (at the time of
 
 https://alphasite-admin.dts-stn.com/plugins/content-manager/collectionType/application::experiment.experiment?page=1&pageSize=10&_sort=ExperimentTitle_EN:ASC (link only works if logged in)
 
-All issues: 87.
+**Total: 87**
 
 | Problem | # | Explanation | Fix | Size  |
 |---------|---|-------------|-----|----------|
@@ -57,13 +87,13 @@ All issues: 87.
 | Document should have one main landmark    |   1 | There is no [HTML landmark element present](https://www.w3.org/TR/wai-aria-practices/examples/landmarks/HTML5.html), like a `<main>`.            |  Let's add a `<main>` and `<nav>` for the sidebar.   |  XS      |
 |  All page content should be contained by landmarks   |  47 |  There is no [HTML landmark element](https://www.w3.org/TR/wai-aria-practices/examples/landmarks/HTML5.html) to wrap all the content.          |  We should move all the non-sidebar content into a `<main>`.   |     XS     |
 
-### Page for 1 "Experiment"
+### Page for a single "Experiment"
 
 Note that these are called "Projects" now on the alpha site, but (at the time of writing) are "Experiments" in Strapi.
 
 https://alphasite-admin.dts-stn.com/plugins/content-manager/collectionType/application::experiment.experiment/1 (link only works if logged in)
 
-All issues: 48.
+**Total: 48**
 
 | Problem | # | Explanation | Fix | Size  |
 |---------|---|-------------|-----|----------|
