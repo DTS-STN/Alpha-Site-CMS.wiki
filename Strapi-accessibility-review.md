@@ -1,5 +1,3 @@
-Strapi a11y problems
-
 Blurb about Strapi
 
 Blurb about the assessment
@@ -21,7 +19,7 @@ All issues: 14.
 |   Page should contain a level-one heading  |  1 |   There's no `<h1>` on the page.          | Let's add an `<h1>`. We can potentially hide it so that it only shows up for screen readers.    |  S        |
 |  All page content should be contained by landmarks   |  7 |  There is no [HTML landmark element](https://www.w3.org/TR/wai-aria-practices/examples/landmarks/HTML5.html) to wrap all the content.          |  Let's put everything in a `<main>`.   |     XS     |
 
-
+For this page, there isn't a whole lot of work to do, but we do need to be able to adjust the markup (add more elements), as well as change the CSS (to change some colours). Getting familiar with how to override the Strapi UI will take most of the work. The fixes themselves are all pretty small once we've done that.
 
 
 
