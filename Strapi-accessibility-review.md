@@ -1,3 +1,5 @@
+Author: [Paul Craig](http://github.com/pcraig3)
+
 ## Introduction
 
 Strapi is an open-source, free-to-use headless JavaScript Content Management System (CMS) that enables content-rich experiences to be created, managed and exposed to any digital product, channel or device.
@@ -24,12 +26,14 @@ The large number of violations and warnings identified are in many cases to do w
 
 The list of issues below identify the issues that are being flagged, describes where they occur on the page, how to address them, and then makes a size estimate of how hard it would be to fix. (Note: getting familiarized with Strapi's markup and how the code is organized is not accounted for in the size estimates, only the difficulty of fixing the specific issues themselves.)
 
-What we can see is that many of the issues are fairly small, and with a dedicated amount of time to spend on this (8-12 weeks), Strapi's accessibility would be significantly improved.
+What we can see is that many of the issues are fairly small, and with a dedicated amount of time to spend on this (6-8 sprints), Strapi's accessibility would be significantly improved. Getting familiar with how to override the Strapi UI will take most of the work. The fixes themselves are all pretty manageable once we've done that.
+
 
 ## Accessibility issues identified by axe
 
 Note: Size estimates are based on T-shirt sizing, where:
 
+- `L`: Large: it should take a few days to a week to fix this
 - `M`: Medium: it should take a day or two to fix this
 - `S`: Small: it should take half a day/most of a day to fix this
 - `XS`: Extra-small: it should take 90 minutes or less to fix this
@@ -43,13 +47,12 @@ https://alphasite-admin.dts-stn.com/auth/login
 | Problem | # | Explanation | Fix | Size  |
 |---------|---|-------------|-----|----------|
 | Buttons must have discernible text       | 1  |   It's the little "eye" icon in the password field.           |  We should add a label that says "Show password" or something   |  XS        |
-| Elements must have sufficient colour contrast   | 3  | The validation text is red text on white and the log in button is white text on blue. Both are too low contrast.    |  Darker red and maybe bold font for the validation messages. Darker blue for the login button.    |   XS       |
-| Page must have means to bypass repeated blocks   |   1 |  There's no "skip" link on the page           |  We don't need to fix this. The login page doesn't have repeated blocks.    |   N/A       |
+| Elements must have sufficient colour contrast   | 3  | The validation text is red text on white and the log in button is white text on blue. Both are too low contrast.    |  Darker red and maybe bold font for the validation messages. Darker blue for the login button.    |   S       |
+| Page must have means to bypass repeated blocks   |   1 |  There's no "skip" link on the page           |  We don't need to fix this for this page, because the login page doesn't have repeated blocks.  However, we should fix this for other pages.  |   M       |
 | Document should have one main landmark    |   1 | There is no [HTML landmark element present](https://www.w3.org/TR/wai-aria-practices/examples/landmarks/HTML5.html), like a `<main>`.            |  Let's add a `<main>`.   |  XS      |
 |   Page should contain a level-one heading  |  1 |   There's no `<h1>` on the page.          | Let's add an `<h1>`. We can potentially hide it so that it only shows up for screen readers.    |  S        |
 |  All page content should be contained by landmarks   |  7 |  There is no [HTML landmark element](https://www.w3.org/TR/wai-aria-practices/examples/landmarks/HTML5.html) to wrap all the content.          |  Let's put everything in a `<main>`.   |     XS     |
 
-For this page, there isn't a whole lot of work to do, but we do need to be able to adjust the markup (add more elements), as well as change the CSS (to change some colours). Getting familiar with how to override the Strapi UI will take most of the work. The fixes themselves are all pretty small once we've done that.
 
 ### Dashboard page
 
@@ -60,12 +63,12 @@ https://alphasite-admin.dts-stn.com/ (link only works if logged in)
 | Problem | # | Explanation | Fix | Size  |
 |---------|---|-------------|-----|----------|
 | Buttons must have discernible text   |  2 |  There are 2 buttons, one with a magnifying glass (search) and one with a question mark (help/getting started).        |  We should add labels to see these buttons.     |    XS     |
-| Elements must have sufficient colour contrast   | 8 |  Most of this is the grey-on-black text in the side menu, but there is also some grey-on white text on the dashboard.         |  Adjust the CSS so that we have high-contrast colours for text.    |  XS       |
+| Elements must have sufficient colour contrast   | 8 |  Most of this is the grey-on-black text in the side menu, but there is also some grey-on white text on the dashboard.         |  Adjust the CSS so that we have high-contrast colours for text.    |  M       |
 |  Links must have discernible text  |   1 |  This is similar to the "buttons" issue. The logo at the top is a background image, not text.  | We should add a label to the logo.     |   XS      |
 |  Alternative text of images should not be repeated as text  |  7 | There are several corporate logos here, and the image alt text is repeated by the text beside the logos.        |  Remove the alt text.  |   XS      |
 | Document should have one main landmark    |   1 | There is no [HTML landmark element present](https://www.w3.org/TR/wai-aria-practices/examples/landmarks/HTML5.html), like a `<main>`.            |  Let's add a `<main>` and `<nav>` for the sidebar.   |  XS      |
 |   Page should contain a level-one heading  |  1 |   There's no `<h1>` on the page.          | Let's add an `<h1>`. We can potentially hide it so that it only shows up for screen readers.    |  S        |
-|  All page content should be contained by landmarks   |  19 |  There is no [HTML landmark element](https://www.w3.org/TR/wai-aria-practices/examples/landmarks/HTML5.html) to wrap all the content.          |  We should move all the non-sidebar content into a `<main>`.   |     XS     |
+|  All page content should be contained by landmarks   |  19 |  There is no [HTML landmark element](https://www.w3.org/TR/wai-aria-practices/examples/landmarks/HTML5.html) to wrap all the content.          |  We should move all the non-sidebar content into a `<main>, and the rest into a `<header>` or `<nav>`.   |     S     |
 
 
 ### "Experiments" page
@@ -80,12 +83,12 @@ https://alphasite-admin.dts-stn.com/plugins/content-manager/collectionType/appli
 |---------|---|-------------|-----|----------|
 | Buttons must have discernible text   |  12 |  Same 2 buttons as on the dashboard. But also there are 3 icon-buttons being used for each "experiment" (edit, copy, delete).         |  We should add labels to see these buttons.     |  S  |
 | Elements must have sufficient colour contrast   | 19 |  There are several clusters of text here: dark text in the side menu, and low contrast (grey on white, green on green) on the page.       |  Adjust the CSS so that we have high-contrast colours for text.    |  M   |
-| IDs used in ARIA and labels must be unique |  2  | For the individual entries, there is a checkbox input for bulk actions (check 3, delete them all).  |  We need to update the markup that generates the rows to add IDs  |  S/M  |
+| IDs used in ARIA and labels must be unique |  2  | For the individual entries, there is a checkbox input for bulk actions (check 3, delete them all).  |  We need to update the markup that generates the rows to add IDs  |  M  |
 | id attribute value must be unique |   1 | There is a "settings" dropdown that controls the display of the experiments, and it is using a non-unique ID.  |  Change the ID for the "settings" dropdown.   |  XS  |
 |  Links must have discernible text  |   2 |  This is similar to the "buttons" issue. The logo at the top is a background image, not text, and there are 2 chevrons used to paginate that need a text label.  | We should add a label to the logo and the pagination buttons.    |   XS      |
-| Table header text must not be empty | 2   | The table layout that shows all the individual items is missing a couple of headers.   | We should put in these headers for screen reader users but hide them from the interface.   |  XS  |
+| Table header text must not be empty | 2   | The table layout that shows all the individual items is missing a couple of headers.   | We should put in these headers for screen reader users but hide them from the interface.   |  S  |
 | Document should have one main landmark    |   1 | There is no [HTML landmark element present](https://www.w3.org/TR/wai-aria-practices/examples/landmarks/HTML5.html), like a `<main>`.            |  Let's add a `<main>` and `<nav>` for the sidebar.   |  XS      |
-|  All page content should be contained by landmarks   |  47 |  There is no [HTML landmark element](https://www.w3.org/TR/wai-aria-practices/examples/landmarks/HTML5.html) to wrap all the content.          |  We should move all the non-sidebar content into a `<main>`.   |     XS     |
+|  All page content should be contained by landmarks   |  47 |  There is no [HTML landmark element](https://www.w3.org/TR/wai-aria-practices/examples/landmarks/HTML5.html) to wrap all the content.          |  We should move all the non-sidebar content into a `<main>, and the rest into a `<header>` or `<nav>`.   |     S |
 
 ### Page for a single "Experiment"
 
@@ -101,7 +104,7 @@ https://alphasite-admin.dts-stn.com/plugins/content-manager/collectionType/appli
 | Elements must have sufficient colour contrast   | 14 |  There are several clusters of text here: dark text in the side menu, and low contrast (grey on white, green on green) on the page.       |  Adjust the CSS so that we have high-contrast colours for text.    |  M   |
 |  Links must have discernible text  |   1 |  This is similar to the "buttons" issue. The logo at the top is a background image, not text.  | We should add a label to the logo.     |   XS      |
 | Document should have one main landmark    |   1 | There is no [HTML landmark element present](https://www.w3.org/TR/wai-aria-practices/examples/landmarks/HTML5.html), like a `<main>`.            |  Let's add a `<main>` and `<nav>` for the sidebar.   |  XS      |
-|  All page content should be contained by landmarks   |  30 |  There is no [HTML landmark element](https://www.w3.org/TR/wai-aria-practices/examples/landmarks/HTML5.html) to wrap all the content.          |  We should move all the non-sidebar content into a `<main>`.   |     XS     |
+|  All page content should be contained by landmarks   |  30 |  There is no [HTML landmark element](https://www.w3.org/TR/wai-aria-practices/examples/landmarks/HTML5.html) to wrap all the content.          |  We should move all the non-sidebar content into a `<main>, and the rest into a `<header>` or `<nav>`.   |     S     |
 
 
 
