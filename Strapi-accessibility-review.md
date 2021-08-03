@@ -26,7 +26,10 @@ The large number of violations and warnings identified are in many cases to do w
 
 The list of issues below identify the issues that are being flagged, describes where they occur on the page, how to address them, and then makes a size estimate of how hard it would be to fix. (Note: getting familiarized with Strapi's markup and how the code is organized is not accounted for in the size estimates, only the difficulty of fixing the specific issues themselves.)
 
-What we can see is that many of the issues are fairly small, and with a dedicated amount of time to spend on this (6-8 sprints), Strapi's accessibility would be significantly improved. Getting familiar with how to override the Strapi UI will take most of the work. The fixes themselves are all pretty manageable once we've done that.
+What we can see is that many of the issues are fairly small, and with a dedicated amount of time to spend on this (6-8 sprints), Strapi's accessibility would be significantly improved. 
+
+Here is a more detailed remediation plan: [Strapi remediation plan](https://014gc.sharepoint.com/:w:/s/DECD/Eez_IQotx4hKnUsvQAfv0pMBb10F3IiOlY-ny4WqSrAOag?e=iHsjLo) 
+(Note: must be an ESDC employee to access.) 
 
 
 ## Accessibility issues identified by axe
