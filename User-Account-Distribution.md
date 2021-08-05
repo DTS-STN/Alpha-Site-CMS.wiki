@@ -1,8 +1,10 @@
 ## Getting an Account
 
-Accounts are managed by users in the system with the 'Super Admin' role. They are the only users that can create or modify the accounts of other users.
+Accounts are created and managed by users in the system with the 'Super Admin' role. They are the only users that can create or modify the accounts of other users.
 
-To have an account created, potential users request a Super Admin to create one, providing their email. An account with the appropriate permissions will be created for the user. Currently there are 3 possible roles:
+Content writers who will be modifying or creating content, as well as developers of the CMS are given accounts.
+
+To have an account created, potential users can request a Super Admin to create one, providing their email. An account with the appropriate permissions will be created for the user. Currently there are 3 possible roles:
 
 - **Author**: Can create content and manage content that they have created
 
