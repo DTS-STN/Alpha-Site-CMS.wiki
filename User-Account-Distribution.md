@@ -4,7 +4,9 @@ Accounts are created and managed by users in the system with the 'Super Admin' r
 
 Content writers who will be modifying or creating content, as well as developers of the CMS are given accounts.
 
-To have an account created, potential users can request a Super Admin to create one, providing their email. An account with the appropriate permissions will be created for the user. Currently there are 3 possible roles:
+To have an account created, potential users can request a Super Admin to create one, providing their email. Accounts will only be granted to verified ESDC employees (or contractors) who have been reliability cleared, and only for a specific purpose (eg, to create a specific project card).
+
+If the request is approved, an account with the appropriate permissions will be created for the user. Currently there are 3 possible roles:
 
 - **Author**: Can create content and manage content that they have created
 
