@@ -167,8 +167,22 @@ Alpha-Site-CMS\extensions\users-permissions\admin\src\containers\EmailTemplates\
 
 ***
 
+**Plugins -> Content-Types Builder -> Components -> Collection Types**
+
+**Plugins -> Content-Types Builder -> Components -> Page-Elements**
+
+Alpha-Site-CMS\extensions\content-type-builder\admin\src\components\ListRow\index.js
+
+***
+
+**Collection Types**
+
+Modify IconLinks component link and add translatable parameter:
+
+Alpha-Site-CMS\extensions\content-manager\admin\src\components\CustomTable\Row\index.js
 
 
+***
 
 
 
