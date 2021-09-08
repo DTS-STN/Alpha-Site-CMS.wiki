@@ -115,4 +115,31 @@ Axe is an accessibility testing engine for websites and other HTML-based user in
 * VoiceOver on Mac
 * JAWS, NVDA or Narrator on Windows
 
+## Open Questions
+* We are working on getting permission to push code upstream. Timeline TBD.
+
+## Issue-specific notes:
+### Adding aria-label to IconButtons: override files to admin and extensions folders.
+
+**Settings -> PERMISSIONS -> Roles**
+Alpha-Site-CMS\admin\src\components\Roles\RoleList\RoleRow.js
+Solution: Import customized IconLinks 
+
+Adding translatable parameter:
+Alpha-Site-CMS\admin\src\containers\Roles\ListPage\index.js
+
+**Settings -> PERMISSIONS -> Users**
+Alpha-Site-CMS\admin\src\components\Users\List\index.js
+Solution: Use CustomFontAwesomeIcon instead if FontAwesomeIcon
+
+
+
+
+
+
+
+
+
+
+
 
