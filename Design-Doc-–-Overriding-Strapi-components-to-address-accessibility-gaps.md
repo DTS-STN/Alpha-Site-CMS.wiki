@@ -76,5 +76,27 @@ Some plugins will create files in these folders so you can then modify them. You
 > 2. modify style within that copy.
 > Path: ./admin/src/components/LeftMenu/LeftMenuHeader/Wrapper.js
 
+### Long-term solutions
+We have also an alternative long-term solution which is to contribute changes back to the upstream packages in Strapi and Buffet.
+
+* Contribute to Strapi 
+* RFC
+Before contributing, you will probably have to create a RFC (Request For Comments) on this strapi/rfcs repo.
+* CLA (Contributor License Agreement)
+In order to accept your pull request, we need you to submit a CLA (Contributor License Agreement).
+* Documentation
+Pull requests relating to fixing documentation for the latest release should be directed towards the documentation repo.
+* Bugs
+Before filing a new issue, try to make sure the problem does not already exist.
+* Pull Request 
+Before submitting your pull request make sure the following requirements are fulfilled:
+  * Fork the repository and create your branch from master.
+  * Run yarn setup in the repository root.
+  * If you’ve fixed a bug or added code that should be tested, add the tests and then link the corresponding issue in either your commit or your PR!
+  * Ensure the test suites are passing:
+  * yarn test:unit
+  * yarn test:front
+  * Make sure your code lints (yarn lint).
+
 
 
