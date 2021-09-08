@@ -69,7 +69,6 @@ Some plugins will create files in these folders so you can then modify them. You
 >   * services: You can extend the plugin's services by creating services with the same names and override certain methods.
 
 > To customize a plugin, any file added in my-app/extensions/<plugin-name>/admin/ will be copied and used instead of the original.
-
 > For example, to change the top-left admin panel's color:
 > 1. create a copy of the
 > ./node_modules/strapi-admin/admin/src/components/LeftMenu/LeftMenuHeader folder to
