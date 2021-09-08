@@ -125,7 +125,7 @@ Axe is an accessibility testing engine for websites and other HTML-based user in
 
 Alpha-Site-CMS\admin\src\components\Roles\RoleList\RoleRow.js
 
-Solution: Import customized IconLinks 
+**Solution**: Import customized IconLinks 
 
 Adding translatable parameter:
 Alpha-Site-CMS\admin\src\containers\Roles\ListPage\index.js
@@ -134,7 +134,29 @@ Alpha-Site-CMS\admin\src\containers\Roles\ListPage\index.js
 
 Alpha-Site-CMS\admin\src\components\Users\List\index.js
 
-Solution: Use CustomFontAwesomeIcon instead if FontAwesomeIcon
+**Solution**: Use CustomFontAwesomeIcon instead if FontAwesomeIcon
+
+**Settings -> USERS & PERMISSIONS PLUGIN -> Roles**
+
+Alpha-Site-CMS\extensions\users-permissions\admin\src\components\Roles\RoleRow\index.js
+
+**Solution**: Import customized IconLinks 
+
+Adding translatable parameter:
+
+Alpha-Site-CMS\extensions\users-permissions\admin\src\containers\Roles\ListPage\index.js
+
+**Settings -> USERS & PERMISSIONS PLUGIN -> Providers**
+
+**Settings -> USERS & PERMISSIONS PLUGIN -> Email Templates**
+
+Alpha-Site-CMS\extensions\users-permissions\admin\src\components\ListRow\index.js
+
+Alpha-Site-CMS\extensions\users-permissions\admin\src\containers\Providers\index.js
+
+Alpha-Site-CMS\extensions\users-permissions\admin\src\containers\EmailTemplates\index.js
+
+**Solution**: Import customized IconLinks 
 
 
 
