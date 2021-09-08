@@ -27,10 +27,10 @@ These are categories of accessibility warnings:
 
 ## Milestones
 * Tech design
- * Adding aria-label to icon buttons
- * Document should have 1 main landmark
- * All page content contained by landmarks
- * Alt text of images should not be repeated as text
+ ** Adding aria-label to icon buttons
+ ** Document should have 1 main landmark
+ ** All page content contained by landmarks
+ ** Alt text of images should not be repeated as text
  * Pages should contain one level 1 heading
  * IDs used in ARIA and labels must be unique
  * Table header text must not be empty
