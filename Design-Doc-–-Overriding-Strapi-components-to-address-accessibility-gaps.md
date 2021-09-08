@@ -27,6 +27,7 @@ These are categories of accessibility warnings:
 
 ## Milestones
 * Tech design
+* Implementation
   * Adding aria-label to icon buttons
   * Document should have 1 main landmark
   * All page content contained by landmarks
@@ -40,9 +41,8 @@ These are categories of accessibility warnings:
   * Focus not predictable
   * Login form error messages are not listed or focused after an error
   * Admin UI should be completely French/English bilingual
-
-* Implementation
 * Translation
+  * Adding official French translation of messages to fr.json file to translate the page using FormatJS.
 * Deployment
 * Make upstream contributions
 * Remove local overrides
