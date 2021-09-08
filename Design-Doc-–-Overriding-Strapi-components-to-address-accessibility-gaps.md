@@ -27,7 +27,7 @@ These are categories of accessibility warnings:
 
 ## Milestones
 * Tech design
-* Adding aria-label to icon buttons
+  * Adding aria-label to icon buttons
   * Document should have 1 main landmark
   * All page content contained by landmarks
   * Alt text of images should not be repeated as text
