@@ -121,11 +121,14 @@ Axe is an accessibility testing engine for websites and other HTML-based user in
 ## Issue-specific notes:
 ### Adding aria-label to IconButtons: override files to admin and extensions folders.
 
+***
 **Settings -> PERMISSIONS -> Roles**
 
 Alpha-Site-CMS\admin\src\components\Roles\RoleList\RoleRow.js
 
 **Solution**: Import customized IconLinks 
+
+***
 
 Adding translatable parameter:
 Alpha-Site-CMS\admin\src\containers\Roles\ListPage\index.js
@@ -136,6 +139,8 @@ Alpha-Site-CMS\admin\src\components\Users\List\index.js
 
 **Solution**: Use CustomFontAwesomeIcon instead if FontAwesomeIcon
 
+***
+
 **Settings -> USERS & PERMISSIONS PLUGIN -> Roles**
 
 Alpha-Site-CMS\extensions\users-permissions\admin\src\components\Roles\RoleRow\index.js
@@ -145,6 +150,8 @@ Alpha-Site-CMS\extensions\users-permissions\admin\src\components\Roles\RoleRow\i
 Adding translatable parameter:
 
 Alpha-Site-CMS\extensions\users-permissions\admin\src\containers\Roles\ListPage\index.js
+
+***
 
 **Settings -> USERS & PERMISSIONS PLUGIN -> Providers**
 
@@ -157,6 +164,9 @@ Alpha-Site-CMS\extensions\users-permissions\admin\src\containers\Providers\index
 Alpha-Site-CMS\extensions\users-permissions\admin\src\containers\EmailTemplates\index.js
 
 **Solution**: Import customized IconLinks 
+
+***
+
 
 
 
