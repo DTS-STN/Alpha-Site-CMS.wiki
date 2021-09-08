@@ -1,1 +1,1 @@
-Design Doc 001 – Overriding Strapi components to address accessibility gaps
+# Design Doc 001 – Overriding Strapi components to address accessibility gaps
