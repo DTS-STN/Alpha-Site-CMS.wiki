@@ -1,4 +1,4 @@
-# Design Doc – Overriding Strapi components to address accessibility gaps
+# Design Doc 001 – Overriding Strapi components to address accessibility gaps
 
 status of design doc: Draft        
 Authors: Amir Hosseinpour Panahi
