@@ -124,6 +124,7 @@ Axe is an accessibility testing engine for websites and other HTML-based user in
 **Settings -> PERMISSIONS -> Roles**
 
 Alpha-Site-CMS\admin\src\components\Roles\RoleList\RoleRow.js
+
 Solution: Import customized IconLinks 
 
 Adding translatable parameter:
@@ -132,6 +133,7 @@ Alpha-Site-CMS\admin\src\containers\Roles\ListPage\index.js
 **Settings -> PERMISSIONS -> Users**
 
 Alpha-Site-CMS\admin\src\components\Users\List\index.js
+
 Solution: Use CustomFontAwesomeIcon instead if FontAwesomeIcon
 
 
