@@ -98,5 +98,13 @@ Before submitting your pull request make sure the following requirements are ful
      * yarn test:front
   * Make sure your code lints (yarn lint).
 
+* Contribution Prerequisites
+     * You have Node at >= v10 and <= v14 and Yarn at v1.2.0+.
+     * You are familiar with Git.
+
+Links:
+[Contribute to Strapi](https://web3.lgs.com/extender_upgrade.htmlhttps:/github.com/strapi/strapi/blob/master/CONTRIBUTING.md)
+[Guide for Contributing to Open Source Software ](https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/open-source-software/guide-for-contributing-to-open-source-software.html)
+
 
 
