@@ -21,9 +21,34 @@ These are categories of accessibility warnings:
 
 ## Goals and Non-Goals
 ### Goals
-•	To find a solution to customize Admin Panel and apply requested modifications
-•	Solve accessibility gaps in the Strapi Admin UI
-•	Reduce technical debt
+* To find a solution to customize Admin Panel and apply requested modifications
+* Solve accessibility gaps in the Strapi Admin UI
+* Reduce technical debt
+
+## Milestones
+* Tech design
+* * Adding aria-label to icon buttons
+* * Document should have 1 main landmark
+* * All page content contained by landmarks
+* * Alt text of images should not be repeated as text
+* * Pages should contain one level 1 heading
+* * IDs used in ARIA and labels must be unique
+* * Table header text must not be empty
+* * No skip link
+* * Elements should have sufficient colour contrast (on multiple pages)
+* * Focus styles not visible
+* * Focus not predictable
+* * Login form error messages are not listed or focused after an error
+* * Admin UI should be completely French/English bilingual
+
+* Implementation
+* Translation
+* Deployment
+* Make upstream contributions
+* Remove local overrides
+
+
+
 
 
 
