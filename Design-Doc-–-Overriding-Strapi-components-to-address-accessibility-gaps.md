@@ -62,11 +62,11 @@ Some plugins will create files in these folders so you can then modify them. You
  Extensions folder structure:
  extensions/
  **: Plugin Id
-  * admin: You can extend a plugin's admin by creating a file with the same name, doing so will override the original one.
-  * config: You can extend a plugin's configuration by adding a settings.json file with your custom configuration.
-  * models: Contains the plugin's models that you have overwritten (e.g. when you add a relation to the User model).
-  * controllers: You can extend the plugin's controllers by creating controllers with the same names and override certain methods.
-  * services: You can extend the plugin's services by creating services with the same names and override certain methods.
+   * admin: You can extend a plugin's admin by creating a file with the same name, doing so will override the original one.
+   * config: You can extend a plugin's configuration by adding a settings.json file with your custom configuration.
+   * models: Contains the plugin's models that you have overwritten (e.g. when you add a relation to the User model).
+   * controllers: You can extend the plugin's controllers by creating controllers with the same names and override certain methods.
+   * services: You can extend the plugin's services by creating services with the same names and override certain methods.
 
 
 
