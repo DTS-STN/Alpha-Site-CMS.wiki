@@ -106,5 +106,13 @@ Links:
 * [Contribute to Strapi](https://web3.lgs.com/extender_upgrade.htmlhttps:/github.com/strapi/strapi/blob/master/CONTRIBUTING.md)
 * [Guide for Contributing to Open Source Software ](https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/open-source-software/guide-for-contributing-to-open-source-software.html)
 
+## Testability, Monitoring and Alerting
+To test accessibility warnings, we can use Chrome Screen reader extension. It is a showcase of a fully featured screen reader for the web built using only web technologies such as html and javascript.  This extension specifically works within the Chrome browser to read content aloud.
+* Axe testing
+Axe is an accessibility testing engine for websites and other HTML-based user interfaces. It's fast, secure, lightweight, and was built to seamlessly integrate with any existing test environment.
+[https://www.deque.com/axe/](https://www.deque.com/axe/)  
+* ChromeVox on Chrome OS 
+* VoiceOver on Mac
+* JAWS, NVDA or Narrator on Windows
 
 
